@@ -19,7 +19,7 @@ a drive on the bench, also in CI.
 
 | If you want to … | read |
 |---|---|
-| run a drive over Class 1 I/O in two minutes | [[Implicit I/O]] |
+| run a drive over Class 1 I/O in two minutes | [[Implicit I/O|Implicit-I-O]] |
 | put it into automated tests | [[Testing in CI]] |
 | look something up | the [README](https://github.com/steitec/enip-sim#readme) (reference) |
 

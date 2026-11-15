@@ -1,7 +1,7 @@
 **enip-sim**
 
 - [[Home]]
-- [[Implicit I/O]]
+- [[Implicit I/O|Implicit-I-O]]
 - [[Testing in CI]]
 
 **Links**
