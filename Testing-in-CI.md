@@ -28,7 +28,7 @@ def test_block(enip_bench_factory):
 ```yaml
 services:
   enip:
-    image: ghcr.io/steitec/enip-sim:0.2.1
+    image: ghcr.io/steitec/enip-sim:0.2.2
     ports:
       - 44818:44818
       - 2222:2222/udp
